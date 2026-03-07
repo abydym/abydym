@@ -37,6 +37,3 @@ _Always believe that something wonderful is about to happen_
 
 ---
 
-> “永远相信美好的事情即将发生”
->  
-> _Always believe that something wonderful is about to happen_
